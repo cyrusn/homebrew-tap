@@ -1,8 +1,8 @@
 class Dfm < Formula
   desc "Cross-platform dotfiles and package-list manager using GNU Stow and cloud sync"
   homepage "https://github.com/cyrusn/dotfiles-manager"
-  url "https://github.com/cyrusn/dotfiles-manager/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "e639918fa580a21bfb2b5bae17bad5e8974d09e6b1f4f15d59e49a833b1a7e1c"
+  url "https://github.com/cyrusn/dotfiles-manager/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "957963db90c620e140405e68c547bf1a16c8a22e79fb842cecbbbecb892c77bf"
   license "MIT"
 
   depends_on "fzf"
