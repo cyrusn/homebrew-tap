@@ -1,8 +1,8 @@
 class Dfm < Formula
   desc "Cross-platform developer files, dotfiles, and package-list manager via GNU Stow"
   homepage "https://github.com/cyrusn/developer-files-manager"
-  url "https://github.com/cyrusn/developer-files-manager/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "a1c7f4f53130b45200187b3c943d24fd9c6989de3ef0a45faa11fc32834010e4"
+  url "https://github.com/cyrusn/developer-files-manager/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "137d34d7bc5536e6914e6aba23b000f5e11bd813e723f7315ce4f3ad8d36ae0a"
   license "MIT"
 
   depends_on "jq"
